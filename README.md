@@ -2,6 +2,8 @@
 
 **A 7-page Power BI dashboard on order fulfillment, carriers, depots, inventory accuracy and customers, built on an 814,043-row SAP-style movement ledger: 5 depots, 12 transporters, 180 customers and 394 SKUs, Mar 2023 to Feb 2026.**
 
+**[Open the 10-page portfolio PDF](Northridge_Supply_Chain_Dashboard.pdf)**: a quick tour of all 7 pages, the findings and the data model. The Power BI file is on the [Releases page](https://github.com/vikas-savale/northridge-supply-chain-analytics/releases).
+
 ![Executive Summary](screenshots/page1.png)
 
 Built by [Vikas Savale](https://www.linkedin.com/in/vikas-savale), Pune. Power BI, DAX, Power Query (M). 
