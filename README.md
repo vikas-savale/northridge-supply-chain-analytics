@@ -4,8 +4,8 @@
 
 ![Executive Summary](screenshots/page1.png)
 
-~ [Vikas Savale](https://www.linkedin.com/in/vikas-savale). Power BI, DAX, Power Query (M).
-[`docs/CASE_STUDY.md`](docs/CASE_STUDY.md).
+Built by [Vikas Savale](https://www.linkedin.com/in/vikas-savale), Pune. Power BI, DAX, Power Query (M). 
+One-page write-up: [`docs/CASE_STUDY.md`](docs/CASE_STUDY.md).
 
 ---
 
