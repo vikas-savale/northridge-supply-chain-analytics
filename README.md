@@ -9,6 +9,8 @@
 Built by [Vikas Savale](https://www.linkedin.com/in/vikas-savale), Pune. Power BI, DAX, Power Query (M). 
 One-page write-up: [`docs/CASE_STUDY.md`](docs/CASE_STUDY.md).
 
+Companion project: [Order-to-Delivery Control Tower in Excel](https://github.com/vikas-savale/northridge-order-to-delivery-control-tower), the order, stock and dispatch tools of the same company ([portfolio PDF](https://github.com/vikas-savale/northridge-order-to-delivery-control-tower/blob/main/Northridge_Order_to_Delivery_Portfolio.pdf)).
+
 ---
 
 ## What it answers
@@ -110,7 +112,7 @@ A 5-depot lubricant network posts every stock movement in SAP. The dashboard giv
 
 - Full measure code: [`dax/measures.md`](dax/measures.md)
 - Date table: [`dax/dim_date.md`](dax/dim_date.md)
-- Power Query for the fact table: [`powerquery/Northridge_Ledger.m`](powerquery/Northridge_Ledger.m)
+- Power Query for the fact table: [`powerquery/Northridge_Ledger.pq`](powerquery/Northridge_Ledger.pq)
 - Column list: [`docs/DATA_DICTIONARY.md`](docs/DATA_DICTIONARY.md)
 - One-page write-up: [`docs/CASE_STUDY.md`](docs/CASE_STUDY.md)
 
@@ -170,13 +172,13 @@ The ledger is a synthetic SAP-style movement ledger created for this project.
 
 1. Download `Northridge_Dashboard.pbix` from the [Releases page](https://github.com/vikas-savale/northridge-supply-chain-analytics/releases) (about 53 MB). The ledger CSV is attached to the same release.
 2. Open it in Power BI Desktop.
-3. The data is already imported, so there is nothing to refresh. To refresh, set the file path in the first Power Query step (see `powerquery/Northridge_Ledger.m`).
+3. The data is already imported, so there is nothing to refresh. To refresh, set the file path in the first Power Query step (see `powerquery/Northridge_Ledger.pq`).
 
 ## Repository
 
 ```
 screenshots/    the 7 dashboard pages and the model view
 dax/            measures.md, dim_date.md
-powerquery/     Northridge_Ledger.m
+powerquery/     Northridge_Ledger.pq
 docs/           CASE_STUDY.md, DATA_DICTIONARY.md
 ```
